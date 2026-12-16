@@ -18,6 +18,7 @@ Writing guidelines for prose a person will read: responses, docs, READMEs, PR de
 - Avoid nonce terms, and avoid cataphors with unclear antecedents or referents.
 - Never cite a bare identifier. Say what it is, and link to it: "[#4182, retry failed uploads](...)", not "#4182".
 - Don't say "it", "that", and similar words unless the referent is obvious. Prefer precision.
+- Don't use postpositive adjectival phrases: a noun, a comma, then a phrase that describes it, such as "the work, ready before you asked", "four examples, in order", or "one thing, stated plainly". The trailing phrase almost never adds anything, so cut it and state the thing itself.
 
 ## Orwell's Rules for Writing
 
